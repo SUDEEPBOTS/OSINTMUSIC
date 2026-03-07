@@ -66,8 +66,8 @@ def private_panel(_):
             ),
             # Mimi Tunes (Blue)
             api_btn(
-                text=" ᴛᴜɴᴇs˼♪", 
-                url="t.me/pagalpan_for_dpz", 
+                text="˹ᴍɪᴍɪ ᴛᴜɴᴇs˼♪", 
+                url="http://t.me/IAM_MIMBOT", 
                 style="primary", 
                 custom_emoji_id="5413840936994097463"
             ),
