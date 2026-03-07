@@ -31,10 +31,10 @@ from config import BANNED_USERS
 from strings import get_string
 
 YUMI_PICS = [
-    "https://files.catbox.moe/v0v41s.jpg",
-    "https://files.catbox.moe/v0v41s.jpg",
-    "https://files.catbox.moe/sbaei4.jpg",
-    "https://files.catbox.moe/csyzob.jpg",
+    "https://files.catbox.moe/o3k8rc.jpg",
+    "https://files.catbox.moe/o3k8rc.jpg",
+    "https://files.catbox.moe/o3k8rc.jpg",
+    "https://files.catbox.moe/o3k8rc.jpg",
 ]
 
 # 🔥 PROMO MEIN CUSTOM EMOJIS
@@ -118,7 +118,7 @@ async def start_pm(client, message: Message, _):
     await asyncio.sleep(0.1)
     await loading_1.edit_text("<emoji id='6001132493011425597'>💖</emoji> <b>ʜєʏ ʙᴧʙʏ!</b>")
     await asyncio.sleep(0.1)
-    await loading_1.edit_text("<emoji id='5413840936994097463'>🌺</emoji> <b>ᴍɪᴍɪ ꭙ ϻᴜsɪᴄ ♪\nsᴛᴧʀᴛed!</b>")
+    await loading_1.edit_text("<emoji id='5413840936994097463'>🌺</emoji> <b>ISHANI ꭙ ϻᴜsɪᴄ ♪\nsᴛᴧʀᴛed!</b>")
     await asyncio.sleep(0.1)
     await loading_1.delete()
     
