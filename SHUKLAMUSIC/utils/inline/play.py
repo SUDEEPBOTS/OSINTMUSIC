@@ -60,12 +60,12 @@ def stream_markup_timer(_, chat_id, played, dur):
         ],
         [
             # Update Blue, Support Red
-            api_btn(text=" ᴜᴘᴅᴀᴛᴇ ", url="https://t.me/heartstealer_x", style="success"),
-            api_btn(text=" sᴜᴘᴘᴏʀᴛ ", url="https://t.me/+N08m5L1mCTU2NTE1", style="danger"),
+            api_btn(text=" ᴜᴘᴅᴀᴛᴇ ", url="https://t.me/pagalpan_for_dpz", style="success"),
+            api_btn(text=" sᴜᴘᴘᴏʀᴛ ", url="https://t.me/stylishdpforishu", style="danger"),
         ],
         [
             # Mimi Tunes Blue
-            api_btn(text=" ˹ ᴍɪᴍɪ ᴛᴜɴᴇs ˼ ♪ ", url="https://t.me/SPSUPPORTT1", style="primary")
+            api_btn(text=" ˹  ᴛᴜɴᴇs ˼ ♪ ", url="https://t.me/stylishdpforishu", style="primary")
         ],
         [
             # Close Red
@@ -77,11 +77,11 @@ def stream_markup_timer(_, chat_id, played, dur):
 def stream_markup(_, chat_id):
     buttons = [
         [
-            api_btn(text=" ᴜᴘᴅᴀᴛᴇ ", url="https://t.me/drxgiveway", style="success"),
-            api_btn(text=" sᴜᴘᴘᴏʀᴛ ", url="https://t.me/drx_supportchat", style="danger"),
+            api_btn(text=" ᴜᴘᴅᴀᴛᴇ ", url="https://t.me/pagalpan_for_dpz", style="success"),
+            api_btn(text=" sᴜᴘᴘᴏʀᴛ ", url="https://t.me/stylishdpforishu", style="danger"),
         ],
         [
-            api_btn(text=" ˹ ᴛιᴅᴀʟ ᴛᴜɴᴇs ˼ ♪ ", url="http://t.me/TidalXMusicBot/tidaltunes", style="primary")
+            api_btn(text=" ˹ ᴛᴜɴᴇs ˼ ♪ ", url="https://t.me/stylishdpforishu", style="primary")
         ], 
         [
             api_btn(text=_["CLOSE_BUTTON"], callback_data="close", style="danger")
